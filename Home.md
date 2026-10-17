@@ -18,22 +18,6 @@
 <li>タスク管理</a></li>
 </ol>
 
-<h2>各メンバーページ</h2>
-<ol>
-<li></a></li>
-<li>[エビの卵の剥き身](https://github.com/xio-munakata-ryo/TECH_C_REVIEW_TEST/wiki/%E3%82%A8%E3%83%93%E3%81%AE%E5%8D%B5%E3%81%AE%E5%89%A5%E3%81%8D%E8%BA%AB)</li>
-<li>[大西結雅](https://github.com/xio-munakata-ryo/TECH_C_REVIEW_TEST/wiki/%E5%A4%A7%E8%A5%BF%E7%B5%90%E9%9B%85)</a></li>
-<li>[宗方のおもしろおかしい経済的なゲーム開発](https://github.com/xio-munakata-ryo/TECH_C_REVIEW_TEST/wiki/%E5%AE%97%E6%96%B9%E3%81%AE%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E3%81%8A%E3%81%8B%E3%81%97%E3%81%84%E7%B5%8C%E6%B8%88%E7%9A%84%E3%81%AA%E3%82%B2%E3%83%BC%E3%83%A0%E9%96%8B%E7%99%BA)</a></li>
-<li>[山口奏輝](https://github.com/xio-munakata-ryo/TECH_C_REVIEW_TEST/wiki/%E5%B1%B1%E5%8F%A3%E5%A5%8F%E8%BC%9D)</li>
-<li>[生瀬](https://github.com/xio-munakata-ryo/TECH_C_REVIEW_TEST/wiki/%E7%94%9F%E7%80%AC)</li>
-<li>[福島嘉紘](https://github.com/xio-munakata-ryo/TECH_C_REVIEW_TEST/wiki/%E7%A6%8F%E5%B3%B6%E5%98%89%E7%B4%98)</li>
-<li>[髙瀬晃](https://github.com/xio-munakata-ryo/TECH_C_REVIEW_TEST/wiki/%E9%AB%99%E7%80%AC%E6%99%83)</li>
-
-[](
-テンプレート
-<li>[表示文字](埋め込みリンク)</li>
-)
-</ol>
 <hr>
 <h2>この授業に参加しているPG全員で今後の制作を続けるには</h2>
 
