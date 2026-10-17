@@ -15,6 +15,7 @@
 <li>[[松丸文大|https://github.com/xio-munakata-ryo/TECH_C_REVIEW_TEST/wiki/%E6%9D%BE%E4%B8%B8%E6%96%87%E5%A4%A7]]</li>
 <li>[[生瀬孝三郎|https://github.com/xio-munakata-ryo/TECH_C_REVIEW_TEST/wiki/%E7%94%9F%E7%80%AC%E5%AD%9D%E4%B8%89%E9%83%8E]]</li>
 <li>[[福島嘉紘|https://github.com/xio-munakata-ryo/TECH_C_REVIEW_TEST/wiki/%E7%A6%8F%E5%B3%B6%E5%98%89%E7%B4%98]]</li>
+<li>[[金子奈央|https://github.com/xio-munakata-ryo/TECH_C_REVIEW_TEST/wiki/%E9%87%91%E5%AD%90%E5%A5%88%E5%A4%AE]]</li>
 <li>[[髙瀬晃|https://github.com/xio-munakata-ryo/TECH_C_REVIEW_TEST/wiki/%E9%AB%99%E7%80%AC%E6%99%83]]</li>
 </ol>
 
